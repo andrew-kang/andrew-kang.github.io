@@ -9,7 +9,7 @@ redirect_from:
 
 I am a PhD student in Electrical and Computer Engineering at the University of Michigan, fortunate to be advised by Prof. [Inigo Incer](https://iincer.github.io/). I completed my BA in Mathematics and Computer Science at Cornell University, where I did research with Prof. [Sainyam Galhotra](https://sainyamgalhotra.com/).
 
-My research focuses on formal methods for systems engineering, using tools from applied category theory. Recently, I have been working on lifting the algebra of contracts to topoi.
+My research focuses on the mathematical foundations of compositional design, using tools from applied category theory and formal methods. Recently, I have been working on lifting the algebra of contracts, a formalism for specifying and composing the components of engineering systems, to topoi.
 
 You can reach me at [aykang@umich.edu](mailto:aykang@umich.edu).
 
